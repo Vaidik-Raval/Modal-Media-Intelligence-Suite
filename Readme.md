@@ -46,15 +46,11 @@ The initial direction focused on pure audio features such as danceability, energ
 ├── notebook/
 │   └── Vaidik_Raval_ML_Train.ipynb
 ├── Pages/
-│   ├── EDA_Insights.py
-│   ├── Model Training Information.py
-│   ├── Prediction Tool.py
-│   └── Project_Summary.py
-└── song-popularity-app/
-    ├── app.py
-    ├── README.md
-    ├── requirements.txt
-    └── utils.py
+    ├── EDA_Insights.py
+    ├── Model Training Information.py
+    ├── Prediction Tool.py
+    └── Project_Summary.py
+
 ```
 
 ## Streamlit Application Modules
